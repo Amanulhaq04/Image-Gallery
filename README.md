@@ -60,10 +60,4 @@ The project was built on the principle of **"Visual Weight and Depth."** Unlike 
 
 ---
 
-## 📜 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-
 **Crafted with 🖤 for the lovers of fine art.**
